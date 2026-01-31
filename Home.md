@@ -79,7 +79,7 @@ Code> print "Hello"
 Code> print "MASS YYDS"
 Code> done
 ```
-而想要使用MASS执行code代码块里的代码该怎么办呢...
+而想要使用MASS执行code代码块里的代码该怎么办呢...🤔
 
 ***
 ### start
@@ -137,7 +137,7 @@ code = []
 call = ['hello', 'echo', 'quit']
 pwd  = C:\Users\XiaoME\Documents\开发\ModernAssembly
 ```
-> _还有好看的颜色呢_
+> _还有好看的颜色呢😏_
 
 ***
 ### del
@@ -184,7 +184,7 @@ Code> done
 /> python
 Hello
 ```
-> _这可能是第一个可以直接运行别的编程语言的编程语言(?)_
+> _这可能是第一个可以直接运行别的编程语言的编程语言🤣(?)_
 
 ***
 ### init
@@ -244,4 +244,4 @@ XiaoME [~\Documents\开发\ModernAssembly] $ #退出去了
 | **pwd** | 路径寄存器 | 存储当前的**工作路径** |
 
 > **这就完了？**
-> **不，我还会写更多！**
+> **不，我还会写更多！😈**
