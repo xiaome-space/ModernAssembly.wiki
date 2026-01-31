@@ -1,7 +1,7 @@
 # 如何使用ModernAssembly
 
 ## 目录
-- [基础语法](#基础语法)
+- [**基础语法**](#基础语法)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• [**print**](#print)
 
@@ -25,7 +25,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• [**exit**](#exit)
 
-- [常用寄存器](#常用寄存器)
+- [**常用寄存器**](#常用寄存器)
 
 **Tips:** 
 
