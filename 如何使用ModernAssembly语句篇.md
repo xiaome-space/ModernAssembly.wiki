@@ -117,4 +117,15 @@ Code> done
 True
 ```
 
+> in和Python的**用法一样**
+
+```MASS
+/> mov fruits ["苹果","香蕉","橙子"]
+/> code
+Code> print "找到了苹果!"
+Code> done
+/> if "苹果" in #[fruits]
+找到了苹果!
+```
+
 **快去试试吧！**
