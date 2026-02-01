@@ -5,6 +5,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• [**loop**](#loop)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• [**for**](#for)
+
 - [**示例**](#示例)
 
 ## 基础语句
@@ -74,7 +76,7 @@ mov times <次数>
 mov rcx loop
 ```
 
-> 比 ```if``` 简单多了(?)
+> _比 ```if``` 简单多了🤔(?)_
 
 ```loop```可以和 ```if``` **结合**
 
@@ -82,6 +84,28 @@ mov rcx loop
 loop <次数> if <表达式>
 ```
 好吧这个**没有低级方式** _(绝对不是我懒得做，去看代码就知道了😥)_
+
+***
+
+### for
+```for``` 可以**遍历对象**到eax寄存器
+
+**基础语法:**
+```MASS
+for <对象>
+```
+结合 ```if``` :
+```MASS
+for <对象> if <表达式>
+```
+
+**低级方式:**
+```MASS
+mov string <对象>
+mov rcx for
+```
+
+> _比 ```if``` 简单亿点(?)_
 
 ***
 
@@ -128,4 +152,16 @@ Code> done
 找到了苹果!
 ```
 
-**快去试试吧！**
+> ```for``` 很方便
+
+```MASS
+/> code
+Code> print #[eax]
+Code> done
+/> for ['x','y','z']
+x
+y
+z
+```
+
+### **快去试试吧！**
